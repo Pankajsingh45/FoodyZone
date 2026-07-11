@@ -3,17 +3,6 @@
 
 A modern, responsive, and user-friendly food ordering interface built with **React.js** and **Vite**. FoodyZone allows users to browse delicious food items, search for their favorite dishes, and filter meals by category through a clean and interactive UI.
 
-## 📸 Preview
-
-> Add screenshots or GIFs of your project here.
-
-<img width="1360" height="622" alt="image" src="https://github.com/user-attachments/assets/98fbb6bc-cdaa-408e-acc1-a48fb836c86b" />
-
-<img width="1345" height="617" alt="image" src="https://github.com/user-attachments/assets/52b214a3-3128-4af8-a2ac-7678e90f0ca1" />
-
-<img width="1356" height="627" alt="image" src="https://github.com/user-attachments/assets/23379731-0faa-4747-80bd-15e1ad3cb15f" />
-
-
 
 ---
 
@@ -133,3 +122,13 @@ This project is licensed under the **MIT License**.
 
 ```
 ```
+## 📸 Preview
+
+> Add screenshots or GIFs of your project here.
+
+<img width="1360" height="622" alt="image" src="https://github.com/user-attachments/assets/98fbb6bc-cdaa-408e-acc1-a48fb836c86b" />
+
+<img width="1345" height="617" alt="image" src="https://github.com/user-attachments/assets/52b214a3-3128-4af8-a2ac-7678e90f0ca1" />
+
+<img width="1356" height="627" alt="image" src="https://github.com/user-attachments/assets/23379731-0faa-4747-80bd-15e1ad3cb15f" />
+
